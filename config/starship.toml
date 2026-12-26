@@ -1,0 +1,34 @@
+# path  branch* ⇣⇡
+# ❯                                                        duration
+format = "$directory$git_branch$git_status$line_break$character"
+right_format = "$cmd_duration"
+add_newline = true
+
+[directory]
+style = "blue"
+truncation_length = 0
+truncate_to_repo = false
+format = "[$path]($style)"
+
+[git_branch]
+symbol = ""
+style = "bright-black"
+format = " [$branch]($style)"
+
+[git_status]
+format = "[$modified$staged]($style)[$ahead_behind](cyan)"
+style = "bright-black"
+modified = "*"
+staged = "*"
+ahead = " ⇡"
+behind = " ⇣"
+diverged = " ⇣⇡"
+
+[cmd_duration]
+min_time = 5000
+style = "yellow"
+format = "[$duration]($style)"
+
+[character]
+success_symbol = "[❯](magenta)"
+error_symbol = "[❯](red)"

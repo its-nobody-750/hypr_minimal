@@ -1,0 +1,8 @@
+/* Wallpaper grid */
+@theme "theme.rasi"
+
+window { width: 60em; }
+listview { columns: 4; lines: 3; spacing: 0.4em; fixed-height: true; fixed-columns: true; }
+element { orientation: vertical; padding: 0.5em; spacing: 0.4em; }
+element-icon { size: 9em; horizontal-align: 0.5; }
+element-text { horizontal-align: 0.5; }

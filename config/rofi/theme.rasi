@@ -1,0 +1,59 @@
+/* Flat and square. Shared by every menu. */
+* {
+    bg:      #121212;
+    bg-alt:  #1a1a1a;
+    bg-sel:  #2e2e2e;
+    fg:      #e4e4e4;
+    fg-dim:  #a0a0a0;
+    line:    #2f2f2f;
+    red:     #e8877d;
+
+    background-color: transparent;
+    text-color: @fg;
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+    spacing: 0;
+}
+
+window {
+    location: center;
+    anchor: center;
+    width: 34em;
+    background-color: @bg;
+    border: 1px;
+    border-color: @fg;
+}
+
+mainbox { children: [ inputbar, message, listview ]; }
+
+inputbar {
+    background-color: @bg-alt;
+    border: 0 0 1px 0;
+    border-color: @line;
+    padding: 0.8em 1em;
+    spacing: 1em;
+    children: [ prompt, entry ];
+}
+
+prompt { text-color: @fg-dim; }
+entry { placeholder: "search"; placeholder-color: #707070; cursor: text; }
+
+message { padding: 0.5em 1em; border: 0 0 1px 0; border-color: @line; }
+textbox { text-color: @fg-dim; }
+
+listview {
+    lines: 8;
+    columns: 1;
+    fixed-height: false;
+    scrollbar: false;
+    padding: 0.4em;
+}
+
+element { padding: 0.5em 0.6em; spacing: 0.8em; cursor: pointer; }
+element selected { background-color: @bg-sel; }
+element urgent { text-color: @red; }
+element-icon { size: 1.4em; background-color: transparent; }
+element-text { text-color: inherit; vertical-align: 0.5; }
+
+error-message { padding: 1em; }

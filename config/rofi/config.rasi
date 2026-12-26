@@ -1,0 +1,13 @@
+configuration {
+    modi: "drun,window,run";
+    font: "JetBrainsMono Nerd Font Bold 11";
+    show-icons: true;
+    drun-display-format: "{name}";
+    window-format: "{w}  {c}  {t}";
+    display-drun: "apps";
+    display-window: "windows";
+    display-run: "run";
+    click-to-exit: true;
+}
+
+@theme "theme.rasi"

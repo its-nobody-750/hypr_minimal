@@ -1,0 +1,3 @@
+/* Square corners everywhere */
+* { border-radius: 0; }
+window, decoration, .titlebar, headerbar { border-radius: 0; box-shadow: none; }

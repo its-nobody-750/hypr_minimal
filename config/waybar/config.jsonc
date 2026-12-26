@@ -1,0 +1,86 @@
+{
+    "layer": "top",
+    "height": 28,
+    "spacing": 0,
+    "modules-left": ["hyprland/workspaces", "hyprland/window"],
+    "modules-center": ["clock"],
+    "modules-right": ["cpu", "memory", "pulseaudio", "network", "battery", "tray", "custom/notification"],
+
+    "hyprland/workspaces": {
+        "format": "{id}",
+        "on-click": "activate",
+        "all-outputs": true,
+        "persistent-workspaces": { "*": 5 },
+        "on-scroll-down": "hyprctl dispatch \"hl.dsp.focus({workspace = 'e+1'})\"",
+        "on-scroll-up": "hyprctl dispatch \"hl.dsp.focus({workspace = 'e-1'})\""
+    },
+    "hyprland/window": {
+        "max-length": 70,
+        "separate-outputs": true
+    },
+    "clock": {
+        "format": "{:%a %d %b   %H:%M}",
+        "tooltip-format": "<tt>{calendar}</tt>"
+    },
+    "cpu": {
+        "format": "CPU {usage:3}%",
+        "interval": 2,
+        "states": { "warning": 70, "critical": 90 },
+        "tooltip": false,
+        "on-click": "kitty --class floating btop"
+    },
+    "memory": {
+        "format": "RAM {percentage:3}%",
+        "interval": 2,
+        "states": { "warning": 75, "critical": 90 },
+        "tooltip-format": "{used:0.1f} GiB of {total:0.1f} GiB used",
+        "on-click": "kitty --class floating btop"
+    },
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-muted": "󰝟 mute",
+        "format-icons": ["󰕿", "󰖀", "󰕾"],
+        "on-click": "pavucontrol",
+        "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+    },
+    "network": {
+        "format-wifi": "󰖩 {signalStrength}%",
+        "format-ethernet": "󰈀 {ifname}",
+        "format-disconnected": "󰖪 offline",
+        "tooltip-format-wifi": "{essid}\n{ipaddr}\n{frequency} GHz",
+        "tooltip-format-ethernet": "{ifname}\n{ipaddr}",
+        "on-click": "kitty --class floating nmtui"
+    },
+    "battery": {
+        "interval": 10,
+        "states": { "warning": 30, "critical": 15 },
+        "format": "{icon} {capacity}%",
+        "format-charging": "󰂄 {capacity}%",
+        "format-plugged": "󰚥 {capacity}%",
+        "format-icons": ["󰁺", "󰁼", "󰁾", "󰂀", "󰁹"],
+        "tooltip-format": "{timeTo}"
+    },
+    "tray": {
+        "icon-size": 16,
+        "spacing": 10
+    },
+    "custom/notification": {
+        "format": "{icon}",
+        "format-icons": {
+            "none": "󰂜",
+            "notification": "󰂚",
+            "dnd-none": "󰪑",
+            "dnd-notification": "󰂛",
+            "inhibited-none": "󰂜",
+            "inhibited-notification": "󰂚",
+            "dnd-inhibited-none": "󰪑",
+            "dnd-inhibited-notification": "󰂛"
+        },
+        "return-type": "json",
+        "exec": "swaync-client -swb",
+        "on-click": "swaync-client -t -sw",
+        "on-click-right": "swaync-client -d -sw",
+        "tooltip-format": "Left: panel\nRight: do not disturb",
+        "escape": true
+    }
+}

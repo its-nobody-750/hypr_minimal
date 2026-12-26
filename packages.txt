@@ -1,0 +1,58 @@
+# Everything here is in the official Arch repos. No AUR.
+# GPU drivers are picked by install.sh.
+
+# desktop
+hyprland
+hyprlock
+hypridle
+hyprsunset
+hyprpicker
+hyprpolkitagent
+xdg-desktop-portal-hyprland
+xdg-desktop-portal-gtk
+waybar
+swaync
+rofi
+awww
+
+# apps
+kitty
+firefox
+thunar
+neovim
+btop
+pavucontrol
+
+# screenshots, clipboard, media keys, helpers
+grim
+slurp
+wl-clipboard
+cliphist
+brightnessctl
+playerctl
+libnotify
+jq
+
+# audio, network, bluetooth
+pipewire
+pipewire-alsa
+pipewire-pulse
+wireplumber
+networkmanager
+bluez
+bluez-utils
+
+# shell
+zsh
+zsh-autosuggestions
+zsh-syntax-highlighting
+starship
+fzf
+eza
+fastfetch
+
+# fonts, cursor
+ttf-jetbrains-mono-nerd
+noto-fonts
+noto-fonts-emoji
+adwaita-cursors
