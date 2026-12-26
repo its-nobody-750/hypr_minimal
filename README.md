@@ -56,7 +56,7 @@ Panel buttons, in order: Wi-Fi, Bluetooth, speaker, microphone, keep awake, igno
 - Wallpapers: put images in `~/Pictures/Wallpapers`. The default is solid `#121212`.
 - Shell extras for one machine: `~/.zshrc_custom`
 
-Pair Bluetooth devices with `bluetoothctl`. For fingerprint unlock, install and enroll with `fprintd`, then add `auth { fingerprint { enabled = true } }` to `hyprlock.conf`.
+Pair Bluetooth devices with Bluetooth Manager (`Super+D`, type "blue"). For fingerprint unlock, install and enroll with `fprintd`, then add `auth { fingerprint { enabled = true } }` to `hyprlock.conf`.
 
 ## License
 

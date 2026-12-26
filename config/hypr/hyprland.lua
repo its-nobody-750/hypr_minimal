@@ -86,6 +86,7 @@ local function floating(name, class, size)
     hl.window_rule({ name = name, match = { class = class }, float = true, center = true, size = size })
 end
 floating("pavucontrol", ".*org.pulseaudio.pavucontrol.*", "700 600")
+floating("blueman", "blueman-manager", "800 600")
 floating("share-picker", "hyprland-share-picker", "600 400")
 floating("file-dialog", "xdg-desktop-portal-gtk", "800 600")
 floating("floating-terminal", "floating", "1000 700")
